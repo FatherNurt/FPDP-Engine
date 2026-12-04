@@ -4,6 +4,8 @@ All 75 notebooks from the two source collections are available here. The 49 FPDP
 
 This is a snapshot. The original FUNt repository remains available and is not automatically synchronized with these copies. For continuity, this index does not designate a preferred version or replace a published record.
 
+For publications and their version-specific DOIs, see the [Zenodo DOI index](./ZENODO_DOI_INDEX.md).
+
 ## Quick access: C9
 
 - [Autonomous capture control](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Autonomous_Capture_Control.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Autonomous_Capture_Control.ipynb)
