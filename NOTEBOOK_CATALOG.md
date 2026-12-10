@@ -1,10 +1,10 @@
 # Notebook catalog
 
-93 notebooks on the `MAIN` branch. Browse by group or use Find in Page. Each notebook links to its original GitHub location and opens in Colab. Version labels are not endorsements or publication status.
+100 notebooks on the `MAIN` branch. Browse by group or use Find in Page. Each notebook links to its original GitHub location and opens in Colab. Version labels are not endorsements or publication status.
 
 [Combined backup snapshot](./COMBINED_BACKUP.md) · [Zenodo DOI index](./ZENODO_DOI_INDEX.md)
 
-## Added since the combined backup snapshot (18)
+## Added since the combined backup snapshot (25)
 
 - [C9_Angular_Cohesion_Adversarial_Audit_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Angular_Cohesion_Adversarial_Audit_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Angular_Cohesion_Adversarial_Audit_v01.ipynb)
 - [C9_Collective_Electromagnetic_Lattice_Admissibility_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Collective_Electromagnetic_Lattice_Admissibility_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Collective_Electromagnetic_Lattice_Admissibility_v01.ipynb)
@@ -24,6 +24,13 @@
 - [C9_Reciprocal_Harmonic_Generation_Cyclical_Closure_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Reciprocal_Harmonic_Generation_Cyclical_Closure_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Reciprocal_Harmonic_Generation_Cyclical_Closure_v01.ipynb)
 - [C9_Reciprocal_Impedance_Resonance_Persistence_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Reciprocal_Impedance_Resonance_Persistence_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Reciprocal_Impedance_Resonance_Persistence_v01.ipynb)
 - [C9_Standing_Wave_Persistence_Control_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Standing_Wave_Persistence_Control_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Standing_Wave_Persistence_Control_v01.ipynb)
+- [Roman_B0_1_Program1061_v1_1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_1_Program1061_v1_1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_1_Program1061_v1_1.ipynb)
+- [Roman_B0_1_Program1061.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_1_Program1061.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_1_Program1061.ipynb)
+- [Roman_B0_2_v1_2.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_2_v1_2.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_2_v1_2.ipynb)
+- [Roman_B0_3_Dither_v1_0.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_3_Dither_v1_0.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_3_Dither_v1_0.ipynb)
+- [Roman_B0_4_2_Units_v1_0.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_2_Units_v1_0.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_2_Units_v1_0.ipynb)
+- [Roman_B0_4_Lite_v1_1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_Lite_v1_1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_Lite_v1_1.ipynb)
+- [Roman_Observational_Readiness_Monitor_v1_0_RC1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_Observational_Readiness_Monitor_v1_0_RC1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_Observational_Readiness_Monitor_v1_0_RC1.ipynb)
 
 ## C9 research (46)
 
@@ -123,12 +130,19 @@
 - [Quantum_Connectivity_Lab_v0_5_4d_QZ_Recovery.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Quantum_Connectivity_Lab_v0_5_4d_QZ_Recovery.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Quantum_Connectivity_Lab_v0_5_4d_QZ_Recovery.ipynb)
 - [Quantum_Connectivity_Lab_v0_5.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Quantum_Connectivity_Lab_v0_5.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Quantum_Connectivity_Lab_v0_5.ipynb)
 
-## Other notebooks (4)
+## Other notebooks (11)
 
 - [137_Root_v2_RC1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/137_Root_v2_RC1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/137_Root_v2_RC1.ipynb)
 - [Hydrogen_Phase_Geometry_Lab_v0_1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Hydrogen_Phase_Geometry_Lab_v0_1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Hydrogen_Phase_Geometry_Lab_v0_1.ipynb)
 - [Maxwell_Wigner_Correspondence_Lab_v0_1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Maxwell_Wigner_Correspondence_Lab_v0_1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Maxwell_Wigner_Correspondence_Lab_v0_1.ipynb)
 - [Physmatics_Laws_&_Invariants_Compendium_(v1_0).ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Physmatics_Laws_%26_Invariants_Compendium_%28v1_0%29.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Physmatics_Laws_%26_Invariants_Compendium_%28v1_0%29.ipynb)
+- [Roman_B0_1_Program1061_v1_1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_1_Program1061_v1_1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_1_Program1061_v1_1.ipynb)
+- [Roman_B0_1_Program1061.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_1_Program1061.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_1_Program1061.ipynb)
+- [Roman_B0_2_v1_2.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_2_v1_2.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_2_v1_2.ipynb)
+- [Roman_B0_3_Dither_v1_0.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_3_Dither_v1_0.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_3_Dither_v1_0.ipynb)
+- [Roman_B0_4_2_Units_v1_0.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_2_Units_v1_0.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_2_Units_v1_0.ipynb)
+- [Roman_B0_4_Lite_v1_1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_Lite_v1_1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_Lite_v1_1.ipynb)
+- [Roman_Observational_Readiness_Monitor_v1_0_RC1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_Observational_Readiness_Monitor_v1_0_RC1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_Observational_Readiness_Monitor_v1_0_RC1.ipynb)
 
 ## Exact duplicates
 
