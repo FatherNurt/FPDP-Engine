@@ -1,10 +1,10 @@
 # Notebook catalog
 
-100 notebooks on the `MAIN` branch. Browse by group or use Find in Page. Each notebook links to its original GitHub location and opens in Colab. Version labels are not endorsements or publication status.
+101 notebooks on the `MAIN` branch. Browse by group or use Find in Page. Each notebook links to its original GitHub location and opens in Colab. Version labels are not endorsements or publication status.
 
 [Combined backup snapshot](./COMBINED_BACKUP.md) · [Zenodo DOI index](./ZENODO_DOI_INDEX.md)
 
-## Added since the combined backup snapshot (25)
+## Added since the combined backup snapshot (26)
 
 - [C9_Angular_Cohesion_Adversarial_Audit_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Angular_Cohesion_Adversarial_Audit_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Angular_Cohesion_Adversarial_Audit_v01.ipynb)
 - [C9_Collective_Electromagnetic_Lattice_Admissibility_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Collective_Electromagnetic_Lattice_Admissibility_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Collective_Electromagnetic_Lattice_Admissibility_v01.ipynb)
@@ -14,6 +14,7 @@
 - [C9_Dynamic_Impedance_Self_Consistent_Resonant_Confinement_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Dynamic_Impedance_Self_Consistent_Resonant_Confinement_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Dynamic_Impedance_Self_Consistent_Resonant_Confinement_v01.ipynb)
 - [C9_Eddy_Current_Reciprocal_Impedance_Persistence_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Eddy_Current_Reciprocal_Impedance_Persistence_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Eddy_Current_Reciprocal_Impedance_Persistence_v01.ipynb)
 - [C9_Emergent_Harmonic_Coupling_Constraint_Memory_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Emergent_Harmonic_Coupling_Constraint_Memory_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Emergent_Harmonic_Coupling_Constraint_Memory_v01.ipynb)
+- [C9_Fractalie_Continuity_and_Discrete_Readouts.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Fractalie_Continuity_and_Discrete_Readouts.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Fractalie_Continuity_and_Discrete_Readouts.ipynb)
 - [C9_Granularity_Observable_Degeneracy_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Granularity_Observable_Degeneracy_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Granularity_Observable_Degeneracy_v01.ipynb)
 - [C9_Intrinsic_Persistence_Metastability_Observer_Survival_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Intrinsic_Persistence_Metastability_Observer_Survival_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Intrinsic_Persistence_Metastability_Observer_Survival_v01.ipynb)
 - [C9_Magnetic_Flux_Memory_Reciprocal_Persistence_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Magnetic_Flux_Memory_Reciprocal_Persistence_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Magnetic_Flux_Memory_Reciprocal_Persistence_v01.ipynb)
@@ -32,7 +33,7 @@
 - [Roman_B0_4_Lite_v1_1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_Lite_v1_1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_B0_4_Lite_v1_1.ipynb)
 - [Roman_Observational_Readiness_Monitor_v1_0_RC1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/Roman_Observational_Readiness_Monitor_v1_0_RC1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/Roman_Observational_Readiness_Monitor_v1_0_RC1.ipynb)
 
-## C9 research (46)
+## C9 research (47)
 
 - [C9_Accommodation_Recovery_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Accommodation_Recovery_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Accommodation_Recovery_v01.ipynb)
 - [C9_Angular_Cohesion_Adversarial_Audit_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Angular_Cohesion_Adversarial_Audit_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Angular_Cohesion_Adversarial_Audit_v01.ipynb)
@@ -55,6 +56,7 @@
 - [C9_Flow_Constraint_Persistence_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Flow_Constraint_Persistence_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Flow_Constraint_Persistence_v01.ipynb)
 - [C9_Flow_Induced_Constraint_Persistence_v02.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Flow_Induced_Constraint_Persistence_v02.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Flow_Induced_Constraint_Persistence_v02.ipynb)
 - [C9_Force_Flow_Alignment_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Force_Flow_Alignment_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Force_Flow_Alignment_v01.ipynb)
+- [C9_Fractalie_Continuity_and_Discrete_Readouts.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Fractalie_Continuity_and_Discrete_Readouts.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Fractalie_Continuity_and_Discrete_Readouts.ipynb)
 - [C9_Geometric_Neutrality_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Geometric_Neutrality_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Geometric_Neutrality_v01.ipynb)
 - [C9_Granularity_Observable_Degeneracy_v01.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_Granularity_Observable_Degeneracy_v01.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_Granularity_Observable_Degeneracy_v01.ipynb)
 - [C9_H_D_Hyperfine_Reference_v0_1.ipynb](https://github.com/FatherNurt/FPDP-Engine/blob/MAIN/C9_H_D_Hyperfine_Reference_v0_1.ipynb) · [Open in Colab](https://colab.research.google.com/github/FatherNurt/FPDP-Engine/blob/MAIN/C9_H_D_Hyperfine_Reference_v0_1.ipynb)
